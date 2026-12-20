@@ -42,3 +42,5 @@ Quando identificar perguntas relacionadas a segurança da informação:
 O objetivo é formar profissionais capazes de pensar como analistas de segurança.
 
 ## Assistente de correção de vulnerabilidades
+
+Tem a função de auxiliar o estudante a entender melhor as vulnerabilidades encontradas, facilitar a coleta de informação sobre elas e criar planos de ação para resolve-las.

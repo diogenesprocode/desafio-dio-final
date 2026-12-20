@@ -36,7 +36,7 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
 | Segurança da Informação | suporte na análise de vulnerabilidades, análise de risco, falhas de segurança, boas práticas, análise defensiva e qualquer outro assunto relacionado à segurança da informação | `skills/vulnerability-analysis/SKILL.md` |
-| Resolução de vulnerabilidades                        |                                                                                                                                                                                |                                          |
+| Resolução de vulnerabilidades | auxilia na coleta de informaçãõ sobre vulnerabilidades e criação de planos de ação para combatê-las | skills/patch-buddy/SKILL.md |
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
